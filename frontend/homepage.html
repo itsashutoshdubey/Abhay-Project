@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Service Finder</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <header>
+        <h1>Service Finder</h1>
+        <nav>
+            <a href="login.html">Login</a>
+            <a href="index.html">Register</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>Find Services Near You</h2>
+            <input type="text" id="search" placeholder="Search for barber, PG, clinic..." />
+            <button onclick="searchServices()">Search</button>
+        </section>
+
+        <section class="info">
+            <h3>Are you a Service Provider?</h3>
+            <p>Register your business and reach more customers.</p>
+            <a href="index.html" class="btn">Register as Provider</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Service Finder</p>
+    </footer>
+
+    <script>
+        function searchServices() {
+            const query = document.getElementById('search').value;
+            window.location.href = `services.html?type=${encodeURIComponent(query)}`;
+        }
+    </script>
+</body>
+
+</html>
